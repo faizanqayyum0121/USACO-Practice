@@ -1,7 +1,7 @@
 /*
  * Problem: The Bovine Shuffle
  * Platform: USACO Guide
- * Status:
+ * Status: Accepted
  * Date:11/28/2026
  */
 import java.io.*;

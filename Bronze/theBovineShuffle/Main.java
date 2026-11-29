@@ -25,12 +25,15 @@ public class Main {
         for(int i = 0; i < n; i++){
             ids.add(Long.parseLong(st.nextToken()));
         }
-        List<Long> ordered = new ArrayList<>();
-        for(int i = 0; i < n; i++){
-            ordered.add(ids.get(positions.indexOf(i)));
+        for(int j = 0; j < 3; j++) {
+            List<Long> ordered = new ArrayList<>();
+            for (int i = 0; i < n; i++) {
+                ordered.add(ids.get(positions.indexOf(i)));
+            }
+            ids = ordered
         }
         for(int i = 0; i < n; i++){
-            out.print(ordered.get(i));
+            out.print(ids.get(i));
         }
         out.close();
     }

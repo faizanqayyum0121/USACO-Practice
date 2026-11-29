@@ -14,7 +14,17 @@ public class Main {
 
         StringTokenizer st = new StringTokenizer(br.readLine());
 
-
+        int n = Integer.parseInt(st.nextToken());
+        List<Integer> positions = new ArrayList<>();
+        List<Long> ids = new ArrayList<>();
+        st = new StringTokenizer(br.readLine());
+        for(int i = 0; i < n; i++){
+            positions.add(Integer.parseInt(st.nextToken())-1);
+        }
+        st = new StringTokenizer(br.readLine());
+        for(int i = 0; i < n; i++){
+            ids.add(Long.parseLong(st.nextToken()));
+        }
         out.close();
     }
 }

@@ -1,7 +1,7 @@
 /*
  * Problem: Block Game
  * Platform: USACO Guide
- * Status:
+ * Status: Accepted
  * Date:12/01/2026
  */
 import java.io.*;

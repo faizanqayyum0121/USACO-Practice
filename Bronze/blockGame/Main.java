@@ -13,7 +13,13 @@ public class Main {
         PrintWriter out = new PrintWriter(System.out);
 
         StringTokenizer st = new StringTokenizer(br.readLine());
-
+        int n = Integer.parseInt(st.nextToken());
+        String[][] words = new String[2][n];
+        for(int i = 0; i < n; i++){
+            st = new StringTokenizer(br.readLine());
+            words[0][i] = st.nextToken();
+            words[1][i] = st.nextToken();
+        }
         out.close();
     }
 }
